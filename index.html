@@ -358,7 +358,7 @@ const kumBaslat=async()=>{
     if(u1>0){gl.useProgram(PN);for(const k in buf){const b=buf[k];gl.bindBuffer(gl.ARRAY_BUFFER,b.b);gl.enableVertexAttribArray(b.l);gl.vertexAttribPointer(b.l,b.n,gl.FLOAT,false,0,0)}gl.uniform3f(L.u,u1,u2,u3);gl.uniform1f(L.z,t/1000%600);gl.uniform1f(L.dp,dp);gl.uniform1f(L.d,Math.max(0,(p-.95)/.15));gl.drawArrays(gl.POINTS,0,N)}};
   requestAnimationFrame(dongu)};
 
-{const q=location.search.match(/[?&](tr|en|bg)\b/);dilKur(q?KOD.indexOf(q[1]):0);if(q)dilKapat();else $$('button',SECIM)[0].focus()}tane(SEC.boy);sozler(0);olc();kay();uret();
+{const q=location.search.match(/[?&](tr|en|bg)\b/);dilKur(q?KOD.indexOf(q[1]):0);if(q)dilKapat()}tane(SEC.boy);sozler(0);olc();kay();uret();
 /* büyük fotoğrafları kaydırmadan önce sırayla hazırla */
 addEventListener('load',()=>setTimeout(async()=>{for(const i of $$('.uretim img,.biz .foto img')){i.loading='eager';await i.decode().catch(()=>{})}},600));
 if(gl)kumBaslat().catch(e=>{console.error(e);S.classList.remove('canli')});else if(!durgun)H.style.height='100svh';
